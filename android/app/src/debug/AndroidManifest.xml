@@ -1,0 +1,11 @@
+
+
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Permissions should be here, outside the <application> tag -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <application
+        android:label="meals"
+        android:icon="@mipmap/ic_launcher">
+        <!-- Your activities and other application components go here -->
+    </application>
+</manifest>
